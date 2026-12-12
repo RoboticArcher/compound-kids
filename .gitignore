@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+public/zips/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.vercel/
+*.log
+!data/updates.log
+.DS_Store

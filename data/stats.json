@@ -1,0 +1,20 @@
+{
+  "lastUpdated": "2026-12-11",
+  "pledged": "$27.8B+",
+  "delivered": "$7.58B",
+  "accounts": "~70M",
+  "funded": ">27M",
+  "claimed": "~11M",
+  "claimedAsOf": "2026-12-06",
+  "assets": ">$9B",
+  "assetsAsOf": "2026-12-01",
+  "sharePrices": {
+    "SpaceX": 127.44,
+    "Anthropic": 119.76
+  },
+  "annualLimit": 5000,
+  "employerLimit": 2500,
+  "expenseRatioCap": "0.10%",
+  "index": "S&P 500",
+  "iraAge": 18
+}

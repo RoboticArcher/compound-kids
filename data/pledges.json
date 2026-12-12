@@ -1,0 +1,498 @@
+[
+  {
+    "id": "treasury",
+    "donor": "U.S. Treasury",
+    "type": "government",
+    "amountText": "$1,000",
+    "perChildUsd": 1000,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "$1.3B paid to date",
+    "status": "deposited",
+    "announced": null,
+    "whoQualifies": "U.S. citizens born in 2025–2028 with a valid SSN. An authorized adult must elect the contribution on Form 4547.",
+    "countsTowardLimit": false,
+    "sources": [
+      "https://www.irs.gov/trumpaccounts",
+      "https://www.irs.gov/instructions/i4547"
+    ],
+    "addedAt": "2026-11-01",
+    "rule": {
+      "birthYearMin": 2025,
+      "birthYearMax": 2028
+    }
+  },
+  {
+    "id": "dell",
+    "donor": "Michael & Susan Dell",
+    "type": "philanthropy",
+    "amountText": "$250",
+    "perChildUsd": 250,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "$6.25B · 25M children",
+    "status": "deposited",
+    "announced": "2025-12-02",
+    "whoQualifies": "Born in 2016–2024 in a ZIP with median family income up to $117,300 or living on a military base. Deposits completed Oct 9, 2026. Foster funds reserved for 2027.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://investamerica.org/check-dell-250-eligibility/",
+      "https://www.onedell.com/25-million-children-trump-accounts-dell-contribution"
+    ],
+    "addedAt": "2025-12-02",
+    "rule": {
+      "birthYearMin": 2016,
+      "birthYearMax": 2024,
+      "maxMedianFamilyIncome": 117300,
+      "militaryBaseQualifies": true
+    }
+  },
+  {
+    "id": "dalio",
+    "donor": "Ray & Barbara Dalio",
+    "type": "philanthropy",
+    "amountText": "$250",
+    "perChildUsd": 250,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "~$75M · 300K children",
+    "status": "announced",
+    "announced": "2025-12-17",
+    "whoQualifies": "Connecticut children under 10 in ZIPs with median family income below $150,000.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://www.daliophilanthropies.org/2025/12/17/dalios-connecticut-trump-account/",
+      "https://home.treasury.gov/news/press-releases/sb0340",
+      "https://home.treasury.gov/news/press-releases/sb0374",
+      "https://home.treasury.gov/news/press-releases/sb0372"
+    ],
+    "addedAt": "2025-12-17",
+    "rule": {
+      "states": [
+        "CT"
+      ],
+      "minAge": 0,
+      "maxAge": 9,
+      "maxMedianFamilyIncome": 149999
+    }
+  },
+  {
+    "id": "oklahoma",
+    "donor": "State of Oklahoma",
+    "type": "state",
+    "amountText": "$250",
+    "perChildUsd": 250,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "~50K children",
+    "status": "announced",
+    "announced": "2026-04-23",
+    "whoQualifies": "Oklahoma children with an established account. HB 4071 is signed. Applications have not opened and final terms are pending.",
+    "countsTowardLimit": true,
+    "sources": [
+      "https://oklahoma.gov/treasurer/trump-accounts.html",
+      "https://oklahoma.gov/governor/newsroom/newsroom/2026/building-the-american-dream-governor-stitt-signs-oklahoma-dream-accounts-bill.html"
+    ],
+    "addedAt": "2026-04-23",
+    "rule": {
+      "states": [
+        "OK"
+      ]
+    }
+  },
+  {
+    "id": "spacex",
+    "donor": "SpaceX",
+    "type": "company",
+    "amountText": "1 SpaceX share",
+    "perChildUsd": null,
+    "shares": 1,
+    "shareTicker": "SpaceX",
+    "totalText": "Not disclosed",
+    "status": "expected",
+    "announced": "2026-11-25",
+    "whoQualifies": "Active, claimed accounts for children under 18. First shares expected in December 2026.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+      "https://www.reuters.com/business/media-telecom/musk-says-every-child-us-will-get-two-spacex-shares-2026-11-26/"
+    ],
+    "addedAt": "2026-11-25",
+    "rule": {
+      "requiresClaimedAccount": true,
+      "maxAge": 17,
+      "minAge": 0
+    }
+  },
+  {
+    "id": "musk",
+    "donor": "Elon Musk",
+    "type": "individual",
+    "amountText": "1 SpaceX share",
+    "perChildUsd": null,
+    "shares": 1,
+    "shareTicker": "SpaceX",
+    "totalText": "Not disclosed",
+    "status": "expected",
+    "announced": "2026-11-25",
+    "whoQualifies": "One matching share in June 2027 for active accounts. A separate annual share pledge was announced Nov 26. Future annual gifts are excluded from estimates.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://www.reuters.com/business/media-telecom/musk-says-every-child-us-will-get-two-spacex-shares-2026-11-26/",
+      "https://x.com/elonmusk/status/2126064597039997254",
+      "https://www.reuters.com/business/media-telecom/musk-says-every-child-us-will-get-two-spacex-shares-2026-11-26/"
+    ],
+    "addedAt": "2026-11-26",
+    "rule": {
+      "requiresClaimedAccount": true,
+      "maxAge": 17,
+      "minAge": 0
+    }
+  },
+  {
+    "id": "shotwell",
+    "donor": "Gwynne & Robert Shotwell",
+    "type": "individual",
+    "amountText": "1 SpaceX share",
+    "perChildUsd": null,
+    "shares": 1,
+    "shareTicker": "SpaceX",
+    "totalText": "~2M shares",
+    "status": "in_progress",
+    "announced": "2026-07-06",
+    "whoQualifies": "Born in 2009–2015 with ZIP median family income up to $57,000 or unreported. Check special cases for foster care, overseas bases and areas near 76538 in Texas. Delivery began Dec 10.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://investamerica.org/check-shotwell-spacex-share-eligibility/",
+      "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
+      "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/"
+    ],
+    "addedAt": "2026-07-06",
+    "rule": {
+      "birthYearMin": 2009,
+      "birthYearMax": 2015,
+      "maxMedianFamilyIncome": 57000,
+      "incomeNullQualifies": true
+    }
+  },
+  {
+    "id": "brown",
+    "donor": "Tom & Michelle Brown",
+    "type": "individual",
+    "amountText": "1 Anthropic share",
+    "perChildUsd": null,
+    "shares": 1,
+    "shareTicker": "Anthropic",
+    "totalText": "~$2.4B · 20M shares",
+    "status": "announced",
+    "announced": "2026-12-11",
+    "whoQualifies": "One Anthropic share for children born in 2022–2026. No delivery date yet.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://stockanalysis.com/news/anthropic-tom-brown-shares-trump-accounts/"
+    ],
+    "addedAt": "2026-12-11",
+    "rule": {
+      "birthYearMin": 2022,
+      "birthYearMax": 2026
+    }
+  },
+  {
+    "id": "gerstner",
+    "donor": "Brad Gerstner Family Foundation",
+    "type": "philanthropy",
+    "amountText": "$250",
+    "perChildUsd": 250,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "Not disclosed",
+    "status": "deposited",
+    "announced": "2026-01-28",
+    "whoQualifies": "Indiana children born in 2023–2024 with ZIP median family income up to $150,000 or unreported. Deposited Oct 13, 2026.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://investamerica.org/brad-gerstner-indiana-gift-eligibility/",
+      "https://home.treasury.gov/news/press-releases/sb0374",
+      "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+      "https://investamerica.org/gifts/"
+    ],
+    "addedAt": "2026-01-28",
+    "rule": {
+      "birthYearMin": 2023,
+      "birthYearMax": 2024,
+      "states": [
+        "IN"
+      ],
+      "maxMedianFamilyIncome": 150000,
+      "incomeNullQualifies": true
+    }
+  },
+  {
+    "id": "slootman",
+    "donor": "Frank & Brenda Slootman",
+    "type": "individual",
+    "amountText": "$1,000",
+    "perChildUsd": 1000,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "$22,081,000 · 22,081 children",
+    "status": "deposited",
+    "announced": "2026-11-19",
+    "whoQualifies": "Montana children born in 2023 or 2024.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://investamerica.org/slootman-montana-gift-eligibility/",
+      "https://trumpaccounts.gov/news/trump-accounts-announces-slootman-family-donation-to-montana-children/"
+    ],
+    "addedAt": "2026-11-19",
+    "rule": {
+      "birthYearMin": 2023,
+      "birthYearMax": 2024,
+      "states": [
+        "MT"
+      ]
+    }
+  },
+  {
+    "id": "mehta",
+    "donor": "Neil & Jash Mehta",
+    "type": "individual",
+    "amountText": "$100",
+    "perChildUsd": 100,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "~$6M",
+    "status": "deposited",
+    "announced": null,
+    "whoQualifies": "San Francisco children born in 2016–2024. Funded Nov 11, 2026.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://investamerica.org/mehta-san-francisco-gift-eligibility/",
+      "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+      "https://investamerica.org/gifts/"
+    ],
+    "addedAt": "2026-11-11",
+    "rule": {
+      "birthYearMin": 2016,
+      "birthYearMax": 2024,
+      "counties": [
+        "06075"
+      ]
+    }
+  },
+  {
+    "id": "bisignano",
+    "donor": "Bisignano Family Fund",
+    "type": "philanthropy",
+    "amountText": "$250",
+    "perChildUsd": 250,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "Not disclosed",
+    "status": "deposited",
+    "announced": null,
+    "whoQualifies": "Children born in 2018–2024 in Brooklyn ZIP 11234.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://investamerica.org/bisignano-brooklyn-gift-eligibility/",
+      "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
+      "https://investamerica.org/gifts/"
+    ],
+    "addedAt": "2026-11-27",
+    "rule": {
+      "birthYearMin": 2018,
+      "birthYearMax": 2024,
+      "zips": [
+        "11234"
+      ]
+    }
+  },
+  {
+    "id": "micron",
+    "donor": "Micron Technology",
+    "type": "company",
+    "amountText": "$250",
+    "perChildUsd": 250,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "$250M",
+    "status": "announced",
+    "announced": "2026-06-30",
+    "whoQualifies": "Selected counties in CA, CO, ID, MN, NY, TX and VA. Birth years pending. A separate employee match offers up to $1,000 per child.",
+    "countsTowardLimit": true,
+    "sources": [
+      "https://micron.gcs-web.com/news-releases/news-release-details/micron-announces-250-million-investment-trump-accounts-reaching",
+      "https://www.micron.com/about/sustainability/micron-gives/community-investment"
+    ],
+    "addedAt": "2026-06-30",
+    "rule": {
+      "counties": [
+        "06067",
+        "06085",
+        "08013",
+        "08123",
+        "16001",
+        "16015",
+        "16027",
+        "16039",
+        "16045",
+        "27053",
+        "36001",
+        "36011",
+        "36023",
+        "36045",
+        "36049",
+        "36053",
+        "36065",
+        "36067",
+        "36075",
+        "48085",
+        "48113",
+        "48453",
+        "51683",
+        "51685",
+        "51153"
+      ]
+    }
+  },
+  {
+    "id": "kraken",
+    "donor": "Kraken",
+    "type": "company",
+    "amountText": "Not disclosed",
+    "perChildUsd": null,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "Not disclosed",
+    "status": "announced",
+    "announced": "2026-02-16",
+    "whoQualifies": "Wyoming children born in 2026.",
+    "countsTowardLimit": true,
+    "sources": [
+      "https://www.lummis.senate.gov/press-releases/lummis-annouces-krakens-historic-commitment-to-sponsor-trump-accounts-for-wyoming-newborns/"
+    ],
+    "addedAt": "2026-02-16",
+    "rule": {
+      "birthYearMin": 2026,
+      "birthYearMax": 2026,
+      "states": [
+        "WY"
+      ]
+    }
+  },
+  {
+    "id": "stable-road",
+    "donor": "Ed Freedman’s Stable Road Foundation",
+    "type": "philanthropy",
+    "amountText": "$250",
+    "perChildUsd": 250,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "Not disclosed",
+    "status": "announced",
+    "announced": "2026-07-03",
+    "whoQualifies": "Hawaii foster youth ages 11–17.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-announces-first-in-the-nation-savings-accounts-for-foster-youth/"
+    ],
+    "addedAt": "2026-07-03",
+    "rule": {
+      "minAge": 11,
+      "maxAge": 17,
+      "states": [
+        "HI"
+      ],
+      "fosterOnly": true
+    }
+  },
+  {
+    "id": "loeb",
+    "donor": "Daniel Loeb",
+    "type": "individual",
+    "amountText": "Not disclosed",
+    "perChildUsd": null,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "$1M",
+    "status": "announced",
+    "announced": "2026-12-04",
+    "whoQualifies": "Brooklyn ZIP 11213. Age requirements and individual amounts have not been published.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://x.com/DanielSLoeb1/status/2128932971625226620"
+    ],
+    "addedAt": "2026-12-04",
+    "rule": {
+      "zips": [
+        "11213"
+      ]
+    }
+  },
+  {
+    "id": "anand",
+    "donor": "Anand Legacy Foundation",
+    "type": "philanthropy",
+    "amountText": "Possible $1,000 match",
+    "perChildUsd": null,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "$500K",
+    "status": "announced",
+    "announced": "2026-02-04",
+    "whoQualifies": "Possible match for Kern County newborns whose mothers enroll in an eligible rehabilitation program. Verify enrollment separately.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://atr.org/trumpaccounts/"
+    ],
+    "addedAt": "2026-02-04",
+    "rule": {
+      "counties": [
+        "06029"
+      ]
+    }
+  },
+  {
+    "id": "hamm",
+    "donor": "Harold Hamm",
+    "type": "individual",
+    "amountText": "Not disclosed",
+    "perChildUsd": null,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "Not disclosed",
+    "status": "announced",
+    "announced": null,
+    "whoQualifies": "Oklahoma children. Terms are pending.",
+    "countsTowardLimit": null,
+    "sources": [
+      "https://www.kucoin.com/news/community/SPCX/6b0a5b5cfe5fdf0007d5bbc4"
+    ],
+    "addedAt": "2026-11-27",
+    "rule": {
+      "states": [
+        "OK"
+      ]
+    }
+  },
+  {
+    "id": "minaj",
+    "donor": "Nicki Minaj",
+    "type": "individual",
+    "amountText": "Not disclosed",
+    "perChildUsd": null,
+    "shares": null,
+    "shareTicker": null,
+    "totalText": "$150K–$300K reported",
+    "status": "announced",
+    "announced": "2026-01-28",
+    "whoQualifies": "Eligibility details have not been published.",
+    "countsTowardLimit": true,
+    "sources": [
+      "https://home.treasury.gov/news/press-releases/sb0374",
+      "https://www.cnbc.com/2026/01/28/trump-accounts-nicki-minaj.html"
+    ],
+    "addedAt": "2026-01-28",
+    "rule": null
+  }
+]
